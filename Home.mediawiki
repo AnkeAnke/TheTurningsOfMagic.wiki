@@ -9,7 +9,6 @@ A 2D-3D puzzle game for mobile devices.
 *** A little magician with a big hat
 *** When tapping the screen, he will move one step left/right (depending on the rotation of the camera)
 *** He can not jump and will fall down edges
-    
 ** Snail
 *** A (rather big) snail with an even bigger hat
 *** When rotating the device, it will crawl around the edge to the next gap (the leftmost/rightmost block)
@@ -20,11 +19,9 @@ A 2D-3D puzzle game for mobile devices.
 *** The snail crawls to the opposite direction
 **** Like a bug always trying to stay on the topmost point
 *** The magician will either do nothing or die when >90° are reached (to be tested)
-
 ** Tapping the device
 *** The Magician moves a step to the left or right, depending on tapped screen-half
 *** The snail will do nothing
-
 ** Sliding left/right
 *** Rotates the camera around the current up-axis
 *** Snapps to 90° steps when released
